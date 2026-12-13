@@ -10,7 +10,7 @@
   venue: "IEEE Open Journal of the Industrial Electronics Society"
   details: "pp.1-11"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/published_papers/53070531"
+  webpage: "https://ieeexplore.ieee.org/document/11456199"
 
 - category: journal
   year: 2026
@@ -19,7 +19,7 @@
   venue: "IFAC Journal of Systems and Control"
   details: "100375"
   date: "January 2026"
-  webpage: "https://researchmap.jp/akira_takakura/published_papers/52133057"
+  webpage: "https://doi.org/10.1016/j.ifacsc.2026.100375"
 
 - category: journal
   year: 2026
@@ -28,7 +28,14 @@
   venue: "IEEE Transactions on Industrial Electronics"
   details: "73(5), 7214-7224"
   date: "May 2026"
-  webpage: "https://researchmap.jp/akira_takakura/published_papers/51965135"
+  webpage: "https://ieeexplore.ieee.org/document/11319205"
+
+- category: international_noproc
+  year: 2026
+  title: "A Unified Approach of Simultaneous Estimation of State and Environmental Impedance Using Extended Kalman Filter"
+  authors: "A. Takakura, M. Otsuka, S. Adachi, T. Nozaki"
+  venue: "SICE FESTIVAL 2026"
+  date: "September 15, 2026"
 
 - category: international_proc
   year: 2026
@@ -43,7 +50,6 @@
   authors: "M. Otsuka, A. Takakura, S. Kozu, K. Niwa, K. Hashikawa, T. Nozaki"
   venue: "IEEE 35th International Symposium on Industrial Electronics (ISIE2026)"
   date: "June 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/54246206"
 
 - category: international_noproc
   year: 2026
@@ -51,7 +57,6 @@
   authors: "A. Takakura, I. Kotani, K. Yane, T. Nozaki"
   venue: "IEEE 35th International Symposium on Industrial Electronics (ISIE2026)"
   date: "June 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/54235909"
 
 - category: international_proc
   year: 2026
@@ -59,7 +64,6 @@
   authors: "H. Kurotaki, A. Takakura, T. Yokoyama, T. Murakami, T. Nozaki"
   venue: "The 2026 International Power Electronics Conference (IPEC-2026)"
   date: "June 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/54413429"
 
 - category: international_noproc
   year: 2026
@@ -67,7 +71,6 @@
   authors: "A. Takakura, K. Yane, T. Kitamura, S. Adachi, T. Nozaki"
   venue: "IEEE 19th International Conference on Advanced Motion Control (AMC2026)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52890238"
 
 - category: international_proc
   year: 2026
@@ -75,7 +78,6 @@
   authors: "E. Sariyildiz, A. Takakura, T. Nozaki"
   venue: "IEEE 19th International Conference on Advanced Motion Control (AMC2026)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52890164"
 
 - category: international_proc
   year: 2026
@@ -83,7 +85,6 @@
   authors: "Y. Kajiwara, A. Takakura, E. Sariyildiz, T. Nozaki"
   venue: "IEEJ International Workshop on Sensing, Actuation, Motion Control, and Optimization (SAMCON2026)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52889931"
 
 - category: international_proc
   year: 2026
@@ -91,7 +92,6 @@
   authors: "K. Shirakabe, A. Takakura, K. Yane, T. Nozaki"
   venue: "IEEJ International Workshop on Sensing, Actuation, Motion Control, and Optimization (SAMCON2026)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52889882"
 
 - category: international_proc
   year: 2026
@@ -99,7 +99,6 @@
   authors: "T. Shimada, A. Takakura, T. Nozaki"
   venue: "IEEJ International Workshop on Sensing, Actuation, Motion Control, and Optimization (SAMCON2026)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52889497"
 
 - category: international_proc
   year: 2025
@@ -107,7 +106,7 @@
   authors: "A. Takakura, S. Yashita, T. Nozaki"
   venue: "IFAC Joint Symposia on Mechatronics & Robotics"
   date: "July 2025"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/51965122"
+  webpage: "https://www.sciencedirect.com/science/article/pii/S2405896325016416"
 
 - category: international_proc
   year: 2025
@@ -115,7 +114,7 @@
   authors: "A. Takakura, T. Nozaki"
   venue: "2025 IEEE International Conference on Mechatronics (ICM)"
   date: "March 2025"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/51965088"
+  webpage: "https://ieeexplore.ieee.org/document/10934905"
 
 - category: international_proc
   year: 2024
@@ -123,7 +122,7 @@
   authors: "A. Takakura, K. Yane, T. Nozaki"
   venue: "IECON 2024 - 50th Annual Conference of the IEEE Industrial Electronics Society"
   date: "November 2024"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/51965111"
+  webpage: "https://ieeexplore.ieee.org/document/10905581"
 
 - category: domestic
   year: 2026
@@ -131,14 +130,6 @@
   authors: "A. Takakura, K. Seno, T. Nozaki, K. Sugiura"
   venue: "The 27th SICE System Integration Division Annual Conference (SI2026)"
   date: "December 10, 2026"
-  webpage: "https://si2026.sice-si.org/"
-
-- category: domestic
-  year: 2026
-  title: "A Unified Approach of Simultaneous Estimation of State and Environmental Impedance Using Extended Kalman Filter"
-  authors: "A. Takakura, M. Otsuka, S. Adachi, T. Nozaki"
-  venue: "SICE FESTIVAL 2026"
-  date: "September 15, 2026"
 
 - category: domestic
   year: 2026
@@ -146,7 +137,6 @@
   authors: "A. Takakura, K. Yane, T. Nozaki"
   venue: "IEEJ Industry Applications Society Conference"
   date: "September 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/54832754"
 
 - category: domestic
   year: 2026
@@ -154,7 +144,6 @@
   authors: "T. Shimada, K. Yane, A. Takakura, T. Nozaki"
   venue: "IEEJ Industry Applications Society Conference"
   date: "September 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/54832767"
 
 - category: domestic
   year: 2026
@@ -162,7 +151,6 @@
   authors: "A. Takakura, K. Yane, M. Murakami, T. Kitamura, H. Nakamura, S. Adachi, T. Nozaki"
   venue: "The Society of Instrument and Control Engineers (SICE)"
   date: "March 2026"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/52545190"
 
 - category: domestic
   year: 2025
@@ -170,7 +158,6 @@
   authors: "A. Takakura, S. Adachi, T. Nozaki"
   venue: "IEEJ Industry Applications Society Conference"
   date: "August 2025"
-  webpage: "https://researchmap.jp/akira_takakura/presentations/51965079"
 
 - category: award
   year: 2026
