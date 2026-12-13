@@ -30,7 +30,7 @@
   date: "May 2026"
   webpage: "https://ieeexplore.ieee.org/document/11319205"
 
-- category: international_noproc
+- category: international_proc
   year: 2026
   title: "A Unified Approach of Simultaneous Estimation of State and Environmental Impedance Using Extended Kalman Filter"
   authors: "A. Takakura, M. Otsuka, S. Adachi, T. Nozaki"
