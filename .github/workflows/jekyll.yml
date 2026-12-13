@@ -29,7 +29,7 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # ubuntu-latest (26.04) is not supported by the pinned setup-ruby
     steps:
       - name: Checkout
         uses: actions/checkout@v4
