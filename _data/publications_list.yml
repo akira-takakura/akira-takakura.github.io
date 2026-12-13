@@ -127,6 +127,14 @@
 
 - category: domestic
   year: 2026
+  title: "Robot Manipulation Based on Explicit Object Flow Modeling"
+  authors: "A. Takakura, K. Seno, T. Nozaki, K. Sugiura"
+  venue: "The 27th SICE System Integration Division Annual Conference (SI2026)"
+  date: "December 10, 2026"
+  webpage: "https://si2026.sice-si.org/"
+
+- category: domestic
+  year: 2026
   title: "A Unified Approach of Simultaneous Estimation of State and Environmental Impedance Using Extended Kalman Filter"
   authors: "A. Takakura, M. Otsuka, S. Adachi, T. Nozaki"
   venue: "SICE FESTIVAL 2026"

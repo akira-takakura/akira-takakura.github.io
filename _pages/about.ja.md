@@ -6,9 +6,7 @@ lang: ja
 ref: about
 ---
 
-慶應義塾大学 [野崎研究室](https://nozaki-lab.jp/) 理工学研究科 総合デザイン工学専攻のPh.D.です。指導教員は野崎貴裕教授です。
-
-現在、Carnegie Mellon Universityの[Zackory Erickson](https://zackory.com/)教授（[RCHI Lab](https://rchi-lab.github.io/)）のもとに滞在し、ロボットによる着衣支援（robot-assisted dressing）に関する研究を行っています。
+慶應義塾大学 [野崎研究室](https://nozaki-lab.jp/) 理工学研究科 総合デザイン工学専攻のPh.D.です。指導教員は野崎貴裕教授です。現在、Carnegie Mellon Universityの[Zackory Erickson](https://zackory.com/)教授（[RCHI Lab](https://rchi-lab.github.io/)）のもとに滞在し、ロボットによる着衣支援（robot-assisted dressing）に関する研究を行っています。
 
 学部時代には、慶應義塾大学理工学部システムデザイン工学科の大森浩充先生の下で研究を行っていました。大森先生の研究室では、MRACS、非線形適応最適制御系に対する制御と同定の両立問題に取り組んでいました。
 
@@ -57,7 +55,7 @@ ref: about
   flex: 0 0 6.5em;
   font-variant-numeric: tabular-nums;
   color: var(--global-text-color-light);
-  font-size: 0.9em;
+  font-size: 0.9em; 
 }
 
 #home-news-archive .news-body {
